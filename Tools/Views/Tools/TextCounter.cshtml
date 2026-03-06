@@ -1,0 +1,53 @@
+﻿<div class="container mt-5">
+    <h2 class="mb-4">Text Counter</h2>
+
+    <!-- إعلان أعلى الفورم -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="YYYYYY"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <form method="post">
+        <div class="mb-3">
+            <textarea name="inputText" class="form-control" rows="10" placeholder="Enter your text here">@ViewBag.InputText</textarea>
+        </div>
+        <button class="btn btn-primary">Count</button>
+    </form>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger mt-3">
+            @ViewBag.Error
+        </div>
+    }
+
+    @if (ViewBag.CharCount != null)
+    {
+        <div class="mt-4">
+            <h4>Result:</h4>
+            <ul>
+                <li>Characters: @ViewBag.CharCount</li>
+                <li>Words: @ViewBag.WordCount</li>
+                <li>Lines: @ViewBag.LineCount</li>
+            </ul>
+        </div>
+    }
+
+    <!-- إعلان أسفل الفورم / النتيجة -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="ZZZZZZ"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+</div>

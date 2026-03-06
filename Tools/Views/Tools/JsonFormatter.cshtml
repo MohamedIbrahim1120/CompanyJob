@@ -1,0 +1,47 @@
+﻿<div class="container mt-5">
+
+    <h2 class="mb-4">JSON Formatter</h2>
+
+    <!-- إعلان أعلى الفورم -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="YYYYYY"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <form method="post">
+        <div class="mb-3">
+            <textarea name="jsonInput" class="form-control" rows="10" placeholder="Paste your JSON here"></textarea>
+        </div>
+
+        <button class="btn btn-primary">Format JSON</button>
+    </form>
+
+    @if (ViewBag.Result != null)
+    {
+        <div class="mt-4">
+            <h4>Result</h4>
+            <pre style="background:#111;color:#0f0;padding:20px;border-radius:10px;">
+                @ViewBag.Result
+                </pre>
+        </div>
+    }
+
+    <!-- إعلان أسفل الفورم / النتيجة -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="ZZZZZZ"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+</div>

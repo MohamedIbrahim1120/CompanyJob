@@ -1,0 +1,41 @@
+﻿<div class="container mt-5">
+    <h2 class="mb-4">Compress Image</h2>
+
+    <!-- إعلان أعلى الفورم -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="YYYYYY"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <form method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <input type="file" name="imageFiles" class="form-control" multiple>
+        </div>
+        <button class="btn btn-primary">Compress</button>
+    </form>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger mt-3">
+            @ViewBag.Error
+        </div>
+    }
+
+    <!-- إعلان أسفل الفورم -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="ZZZZZZ"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+</div>

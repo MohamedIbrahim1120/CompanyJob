@@ -1,0 +1,111 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="hero">
+    <div class="container">
+        <h1>Free Online Tools</h1>
+        <p>Simple tools for developers and everyone</p>
+    </div>
+</div>
+
+<!-- إعلان أعلى الصفحة -->
+<div class="text-center my-3">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXX"
+         data-ad-slot="YYYYYY"
+         data-ad-format="auto"></ins>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+</div>
+
+<div style="text-align:center; margin:40px 0;">
+    <a href="/tools/jobapply" id="jobApplyIcon" style="text-decoration:none; color:black;">
+        <div id="jobIconDiv" style="display:inline-block; padding:30px 50px; background:#007bff; color:#fff; border-radius:15px; font-size:22px; cursor:pointer;">
+            💼 التقدم للوظيفة
+        </div>
+    </a>
+</div>
+
+<div class="container mt-5">
+
+    <div class="row g-4">
+
+        <div class="col-md-3">
+            <a href="/tools/jsonformatter">
+                <div class="tool-card">
+                    <div class="tool-icon">🧾</div>
+                    <h5>JSON Formatter</h5>
+                    <p>Format and beautify JSON</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-3">
+            <a href="/tools/ImageToPdf">
+                <div class="tool-card">
+                    <div class="tool-icon">🖼</div>
+                    <h5>Image to PDF</h5>
+                    <p>Convert images to PDF</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-3">
+            <a href="/tools/compressimage" style="text-decoration:none;color:black;">
+                <div class="tool-card">
+                    <div class="tool-icon">📉</div>
+                    <h5>Compress Image</h5>
+                    <p>Reduce image size</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-3">
+            <a href="/tools/textcounter" style="text-decoration:none;color:black;">
+                <div class="tool-card">
+                    <div class="tool-icon">📝</div>
+                    <h5>Text Counter</h5>
+                    <p>Count characters, words & lines</p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- إعلان أسفل الأدوات -->
+<div class="text-center my-3">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXX"
+         data-ad-slot="ZZZZZZ"
+         data-ad-format="auto"></ins>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+</div>
+
+<script>
+    document.getElementById("jobApplyIcon").addEventListener("click", function(e){
+        e.preventDefault();
+        var icon = document.getElementById("jobIconDiv");
+        var countdown = 30;
+        icon.style.background = "#28a745";
+
+        icon.textContent = "الرجاء الانتظار " + countdown + " ثانية ⏳";
+
+        var interval = setInterval(function() {
+            countdown--;
+            icon.textContent = "الرجاء الانتظار " + countdown + " ثانية ⏳";
+
+            if(countdown <= 0) {
+                clearInterval(interval);
+                window.location.href = "/tools/jobapply";
+            }
+        }, 1000);
+    });
+</script>

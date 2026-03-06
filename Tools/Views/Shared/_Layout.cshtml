@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Free Tools</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- كود AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+
+    <style>
+
+        body {
+            background: #f4f6f9;
+            font-family: Segoe UI;
+        }
+
+        .navbar {
+            background: #0f172a;
+        }
+
+        .navbar-brand {
+            color: white !important;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        .hero {
+            background: #0f172a;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+            .hero h1 {
+                font-size: 45px;
+                font-weight: bold;
+            }
+
+        .tool-card {
+            border-radius: 15px;
+            padding: 30px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,.08);
+            transition: .3s;
+            text-align: center;
+        }
+
+            .tool-card:hover {
+                transform: translateY(-5px);
+            }
+
+        .tool-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="/">FreeTools</a>
+        </div>
+    </nav>
+
+    <!-- إعلان أعلى المحتوى -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="YYYYYY"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <!-- محتوى الصفحة -->
+    @RenderBody()
+
+    <!-- إعلان أسفل المحتوى -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="ZZZZZZ"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <footer>
+        © 2026 FreeTools - All Rights Reserved
+    </footer>
+
+</body>
+</html>

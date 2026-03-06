@@ -1,0 +1,85 @@
+﻿<div class="container mt-5" style="max-width:600px;">
+    <h2 class="mb-4">تقديم للوظيفة</h2>
+
+    <!-- إعلان أعلى الفورم -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="YYYYYY"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <form id="jobForm">
+        <div class="mb-3">
+            <input type="text" name="name" placeholder="الاسم" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <input type="tel" name="phone" placeholder="رقم الهاتف" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <input type="email" name="email" placeholder="الحساب Gmail" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <textarea name="experience" placeholder="الخبرات" class="form-control" rows="4" required></textarea>
+        </div>
+        <button type="submit" id="submitBtn" class="btn btn-primary w-100">تم</button>
+    </form>
+
+    <!-- العد التنازلي والرسالة النهائية -->
+    <div id="jobMessage" style="margin-top:15px; font-weight:bold; font-size:18px; display:flex; align-items:center;">
+        <span id="countdown" style="margin-right:10px; color:#555;"></span>
+        <span id="finalMessage" style="color:green; display:none;">✅ تم إرسال طلبك</span>
+    </div>
+
+    <!-- إعلان أسفل الفورم -->
+    <div class="text-center my-3">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXX"
+             data-ad-slot="ZZZZZZ"
+             data-ad-format="auto"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+</div>
+
+<script>
+    document.getElementById("jobForm").addEventListener("submit", function(e){
+        e.preventDefault();
+
+        var form = this;
+        var inputs = form.querySelectorAll("input, textarea");
+        for(var i=0; i<inputs.length; i++){
+            if(inputs[i].value.trim() === ""){
+                alert("يرجى ملء جميع البيانات");
+                inputs[i].focus();
+                return;
+            }
+        }
+
+        var submitBtn = document.getElementById("submitBtn");
+        submitBtn.disabled = true;
+        var countdownSpan = document.getElementById("countdown");
+        var finalMessage = document.getElementById("finalMessage");
+
+        var countdown = 30;
+        countdownSpan.textContent = "يرجى الانتظار " + countdown + " ثانية ⏳";
+        finalMessage.style.display = "none";
+
+        var interval = setInterval(function(){
+            countdown--;
+            if(countdown > 0){
+                countdownSpan.textContent = "يرجى الانتظار " + countdown + " ثانية ⏳";
+            } else {
+                clearInterval(interval);
+                countdownSpan.textContent = "";
+                finalMessage.style.display = "inline";
+            }
+        }, 1000);
+    });
+</script>
